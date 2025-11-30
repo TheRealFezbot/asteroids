@@ -13,6 +13,9 @@ def main():
 
     while game_running:
         log_state()
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                game_running = False
         screen.fill("black")
         pygame.display.flip()
 
